@@ -5,10 +5,10 @@ const productMiddleware = require("../middlewares/products");
 
 router.post(
   "/",
-  productMiddleware.validateProduct,
+  productMiddleware.validateInsertProduct,
   productController.insertProduct
 );
+
 router.get("/", productController.getAllProducts);
-router.get("/:id", productController.getProductById);
 
 module.exports = router;
